@@ -2,3 +2,11 @@ name: genesis
 version: '1.0-SNAPSHOT'
 main: xyz.jauster.genesis.Genesis
 api-version: '1.21'
+commands:
+  group:
+    description: Manage player groups
+    usage: /group <create|join|leave> <groupName>
+  stop:
+    description: Stop the session
+    permission: op
+    usage: /stop
